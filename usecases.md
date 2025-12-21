@@ -27,12 +27,12 @@ Ein Mitarbeiter kann beim Einlass das Ticket eines Kunden kontrollieren. Dazu is
 
 ### 🟥 Kinostatistik anzeigen
 
-Der Kinoinhaber kann sich Statistiken (gesamt, pro Vorstellung oder pro Film) zu seinem Kinobetrieb anzeigen lassen. \
+Der Kinoinhaber kann sich Statistiken (~~gesamt,~~ pro Vorstellung oder pro Film) zu seinem Kinobetrieb anzeigen lassen. \
 Dazu gehören unter anderem:
-* Besucheranzahl
-* Einnahmen 
+* Einnahmen
 * Anzahl reservierter/gebuchter Sitzplätze
-* Beliebteste Filme basierend auf Besucheranzahlen
+* ~~Beliebteste Filme basierend auf gebuchten Sitzplätzen~~
+
 
 <br/>
 
